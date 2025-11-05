@@ -148,8 +148,8 @@ export default function CotizadorPage() {
         throw new Error(data.error || 'Error al crear cotización')
       }
 
-      // Redirigir al histórico o a la vista de PDF
-      router.push(`/cotizador/historico`)
+      // Success message
+      alert('Cotización guardada exitosamente')
     } catch (err: any) {
       setError(err.message)
     } finally {
