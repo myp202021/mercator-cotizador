@@ -163,15 +163,21 @@ export default function CotizadorPage() {
         {/* Header */}
         <div className="bg-white rounded-lg shadow-md p-6 mb-6">
           <div className="flex items-center justify-between">
-            <h1 className="text-3xl font-bold text-gray-900">
-              Cotizador Mercator
-            </h1>
-            <button
-              onClick={() => router.push('/cotizador/historico')}
-              className="px-4 py-2 text-mercator-navy hover:text-blue-800 font-semibold"
-            >
-              Ver Histórico
-            </button>
+            <div className="flex items-center gap-4">
+              <Image
+                src="/logo-color.png"
+                alt="Mercator Group"
+                width={120}
+                height={40}
+                className="object-contain"
+              />
+              <div>
+                <h1 className="text-3xl font-bold text-mercator-navy">
+                  Cotizador
+                </h1>
+                <p className="text-sm text-gray-600">Mercator Group</p>
+              </div>
+            </div>
           </div>
         </div>
 
@@ -530,13 +536,6 @@ export default function CotizadorPage() {
 
           {/* Submit Button */}
           <div className="flex justify-end gap-4">
-            <button
-              type="button"
-              onClick={() => router.push('/cotizador/historico')}
-              className="px-6 py-3 border border-gray-300 text-gray-700 rounded-md hover:bg-gray-50 font-semibold"
-            >
-              Cancelar
-            </button>
             <button
               type="submit"
               disabled={loading}
